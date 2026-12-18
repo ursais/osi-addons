@@ -5,7 +5,7 @@
         <field name="model">helpdesk.ticket</field>
         <field name="inherit_id" ref="helpdesk.helpdesk_ticket_view_form" />
         <field name="arch" type="xml">
-            <xpath expr="//field[@name='legend_blocked']" position="before">
+            <xpath expr="//field[@name='rating_count']" position="before">
                 <field name="use_helpdesk_sale_orders" invisible="1" />
             </xpath>
             <field name="stage_id" position="before">
